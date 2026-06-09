@@ -5,53 +5,36 @@ import ExperienceCard from "../components/ExperienceCard";
 
 const experiences = [
   {
+    title: "Product Manager",
+    company: "HNG Internship (HNG14 Cohort, Abuja)",
+    date: "Apr 2026 – Jun 2026",
+    bullets: [
+      "Owned the full product roadmap for CredLane, a SaaS platform screening job‑readiness candidates and linking them to employers.",
+      "Defined user stories, acceptance criteria, and feature specifications; ran stakeholder interviews to refine the candidate screening workflow, reducing drop‑off in the employer‑linking pipeline.",
+      "Monitored product KPIs and usage data using Excel dashboards, surfacing insights that directly prioritised 3 high‑impact feature iterations.",
+      "Coordinated cross‑functional teams across design, engineering, and business development to deliver milestones on schedule.",
+      "Pursued Quality Assurance and Data Analysis certifications in the same program, applying skills in data validation, analytical reporting, and product quality standards.",
+    ],
+  },
+  {
     title: "Project Manager & Lead Instructor",
     company: "TheLaunchpad.dev",
     date: "Feb 2026 – Apr 2026",
     bullets: [
-      "Led a cohort of 18+ students, achieving 33% project completion rate – above industry average.",
-      "Guided 6 students to graduation, producing 2 capstone projects deployed to production.",
-      "Designed curriculum bridging product management and full-stack development.",
+      "Designed and delivered a full 9-week curriculum covering Bash, Git, DSA, React, Python/FastAPI, and Laravel for a cohort of 18+ enrolled students.",
+      "Architected and built both capstone projects as lead developer: a Payment & Billing System and a Healthcare Clinical Monitoring App.",
+      "Spearheaded all social media marketing: designed promotional flyers and executed multi-platform campaigns across Twitter/X, Instagram, and Facebook.",
+      "Produced the formal Program Report documenting outcomes, retention analysis, and strategic recommendations for future cohorts.",
     ],
   },
   {
-    title: "Full-Stack Developer (Contract)",
-    company: "CredLane",
-    date: "2024 – 2025",
+    title: "Freelance Full-Stack Developer",
+    company: "Self-Employed (Remote)",
+    date: "2025 – 2026",
     bullets: [
-      "Developed and maintained scalable web applications using React and Laravel.",
-      "Optimized database queries and API endpoints for improved system performance.",
-      "Collaborated with cross-functional teams to deliver feature-rich fintech solutions.",
-    ],
-  },
-  {
-    title: "Project Management Intern",
-    company: "Innovertech.ng",
-    date: "2023 – 2024",
-    bullets: [
-      "Assisted in product roadmapping and stakeholder communication for digital products.",
-      "Utilized Figma for UI/UX prototyping and research to streamline development workflows.",
-      "Managed project documentation and delivery timelines for multiple client projects.",
-    ],
-  },
-  {
-    title: "HNG Internship (Full-Stack)",
-    company: "HNG",
-    date: "2023",
-    bullets: [
-      "Participated in a high-intensity remote internship, building production-ready features.",
-      "Collaborated with large engineering teams using Git/GitHub for version control.",
-      "Solved complex algorithmic challenges and implemented responsive UI components.",
-    ],
-  },
-  {
-    title: "Freelance Developer",
-    company: "Self-Employed",
-    date: "2022 – Present",
-    bullets: [
-      "Built custom websites and web applications for small businesses and individuals.",
-      "Managed end-to-end project lifecycles from requirements gathering to deployment.",
-      "Provided technical consultation on SEO, hosting, and digital marketing strategies.",
+      "Delivered Laravel Blade-templated websites for client projects (Carvox and I-Am-Vocal), handling server-side routing, MVC architecture, and view templating.",
+      "Built the complete frontend (HTML, CSS, JavaScript) for the Nationwide League web application in collaboration with a Python backend developer.",
+      "Applied React.js, TypeScript, and JavaScript across 2 years of client projects; used Laravel (PHP) for backend templating and API integration.",
     ],
   },
 ];

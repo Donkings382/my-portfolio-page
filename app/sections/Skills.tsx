@@ -62,10 +62,10 @@ const skillGroups = [
     title: "Backend & Data",
     skills: [
       { name: "Laravel", icon: <SiLaravel /> },
-      { name: "PostgreSQL", icon: <SiPostgresql /> },
+      { name: "Excel", icon: <LuFileSpreadsheet /> },
       {
-        name: "Analysis",
-        icon: <LuFileSpreadsheet />,
+        name: "Data Analysis",
+        icon: <LuChartBar />,
       },
       {
         name: "Architecture",
@@ -74,17 +74,17 @@ const skillGroups = [
     ],
   },
   {
-    title: "Design",
+    title: "Digital & Tools",
     skills: [
-      { name: "Figma", icon: <SiFigma /> },
+      { name: "Social Media", icon: <LuGlobe /> },
       {
-        name: "UI/UX",
+        name: "Content Strategy",
         icon: <LuLayoutList />,
       },
-      { name: "Strategy", icon: <LuSearch /> },
+      { name: "Git / Bash", icon: <SiJavascript /> },
       {
-        name: "Growth",
-        icon: <LuGlobe />,
+        name: "Graphic Design",
+        icon: <SiFigma />,
       },
     ],
   },

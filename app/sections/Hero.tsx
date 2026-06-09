@@ -62,7 +62,7 @@ export default function Hero() {
               View My Projects <LuArrowRight size={20} />
             </a>
             <a
-              href="/pdf/DonKings_CV.pdf"
+              href="/pdf/Don.K(Tendo) Cv.pdf"
               download
               className="w-full sm:w-auto px-8 py-4 border border-white/20 text-white font-bold rounded-full flex items-center justify-center gap-2 hover:bg-white/5 transition-colors"
             >
