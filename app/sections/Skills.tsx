@@ -8,7 +8,7 @@ import {
   SiLaravel,
   SiFigma,
   SiTailwindcss,
-  SiPostgresql,
+
   SiNextdotjs,
 } from "react-icons/si";
 import {

@@ -65,10 +65,10 @@ export default function ProjectCard({
           {description}
         </p>
 
-        {/* Subtle Button - Appears/Slides up on hover */}
+        {/* Subtle Button - Appears/Slides up on hover or always visible on mobile */}
         <button
           onClick={onViewDetails}
-          className="flex items-center gap-2 text-sm font-bold text-white uppercase tracking-widest opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300"
+          className="flex items-center gap-2 text-sm font-bold text-white uppercase tracking-widest md:opacity-0 md:group-hover:opacity-100 transform md:translate-y-2 md:group-hover:translate-y-0 transition-all duration-300"
         >
           View Case Study{" "}
           <LuArrowUpRight size={18} className="text-[rgb(var(--primary))]" />

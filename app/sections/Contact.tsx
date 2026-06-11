@@ -30,10 +30,10 @@ export default function Contact() {
       // Note: You need to replace these with your actual EmailJS IDs
       // SERVICE_ID, TEMPLATE_ID, PUBLIC_KEY
       await emailjs.sendForm(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
+        "service_inhy1ih",
+        "template_rf6pfxy",
         formRef.current,
-        "YOUR_PUBLIC_KEY",
+        "5Ocffn13YK6VHnGqK",
       );
 
       setSubmitStatus("success");
@@ -59,7 +59,7 @@ export default function Contact() {
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
           <div className="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
           <p className="mt-6 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Have a project in mind or want to discuss a potential role? I'm
+            Have a project in mind or want to discuss a potential role? I&apos;m
             always open to new opportunities.
           </p>
         </motion.div>

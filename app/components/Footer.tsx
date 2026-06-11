@@ -61,7 +61,7 @@ export default function Footer() {
         {/* Navigation Shortcut */}
         <div className="mt-8 flex space-x-6 text-sm font-medium text-gray-500 dark:text-gray-400">
           <Link href="#about" className="hover:text-blue-600 transition-colors">
-            About
+            About me
           </Link>
           <Link
             href="#projects"

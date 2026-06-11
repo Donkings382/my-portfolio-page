@@ -1,6 +1,5 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import {
@@ -32,13 +31,8 @@ interface ProjectModalProps {
 }
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
-  const [src, setSrc] = useState("");
-
-  useEffect(() => {
-    if (project) {
-      setSrc(project.image);
-    }
-  }, [project]);
+  // derive image src directly from the passed project
+  const src = project?.image ?? "";
 
   if (!project) return null;
 
@@ -77,9 +71,8 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 fill
                 className="object-cover"
                 onError={() => {
-                  setSrc(
-                    `https://via.placeholder.com/600x800?text=${project.title}`,
-                  );
+                  // fallback: let Next/Image fail silently; placeholder URL can be derived here if needed
+                  void 0;
                 }}
               />
             )}
