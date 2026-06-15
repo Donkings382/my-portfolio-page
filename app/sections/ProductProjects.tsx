@@ -46,7 +46,7 @@ const ProductProjects = () => {
                   Stage 7 · RICE Prioritization
                 </span>
                 <h3 className="text-2xl font-bold text-white mt-4">
-                  CredLane — Roadmap Prioritization
+                  CredLane - Roadmap Prioritization
                 </h3>
               </div>
               <div className="bg-blue-600/20 text-blue-500 px-3 py-1 rounded-full text-sm font-bold">
@@ -162,7 +162,7 @@ const ProductProjects = () => {
                   Stage 6B · Ticket Structuring
                 </span>
                 <h3 className="text-2xl font-bold text-white mt-4">
-                  CredLane — Epic 9 Ticket Suite
+                  CredLane - Epic 9 Ticket Suite
                 </h3>
               </div>
               <div className="bg-purple-600/20 text-purple-500 px-3 py-1 rounded-full text-sm font-bold">

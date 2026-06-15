@@ -119,7 +119,7 @@ export default function Contact() {
                   <p className="text-sm text-gray-500 dark:text-gray-400">
                     Location
                   </p>
-                  <p className="font-semibold">Lagos, Nigeria</p>
+                  <p className="font-semibold">Edo, Nigeria</p>
                 </div>
               </div>
             </div>

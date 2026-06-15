@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Don Kings Ize-Iyamu | Product Manager & React Laravel Developer",
   description:
-    "Portfolio of Don Kings – Product Manager, Full-Stack Developer (React, Laravel), Data Analyst. See projects and experience.",
+    "Portfolio of Don Kings - Product Manager, Full-Stack Developer (React, Laravel), Data Analyst. See projects and experience.",
 };
 
 export default function RootLayout({
