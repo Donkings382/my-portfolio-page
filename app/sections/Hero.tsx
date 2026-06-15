@@ -21,11 +21,11 @@ export default function Hero() {
 
             <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[380px] lg:h-[380px] rounded-2xl overflow-hidden border border-white/10 bg-[#111111] shadow-2xl">
               <Image
-                src="/images/don-kings.jpg"
+                src="/images/Headshot_in_suit.jpeg"
                 alt="Don Kings Ize-Iyamu"
                 width={400}
                 height={400}
-                className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-700 ease-in-out"
+                className="object-cover object-[center_20%] w-full h-full grayscale hover:grayscale-0 transition-all duration-700 ease-in-out"
                 priority
               />
             </div>
