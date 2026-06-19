@@ -54,7 +54,7 @@ export default function Hero() {
             product delivery.
           </motion.p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-4">
             <a
               href="#projects"
               className="w-full sm:w-auto px-8 py-4 bg-[rgb(var(--primary))] text-black font-bold rounded-full flex items-center justify-center gap-2 hover:scale-105 transition-transform"
@@ -62,11 +62,18 @@ export default function Hero() {
               View My Projects <LuArrowRight size={20} />
             </a>
             <a
-              href="/pdf/Don.K(Tendo) Cv.pdf"
+              href="/pdf/Don_Kings_IzeIyamu_CV_FullStack_Developer.pdf"
               download
-              className="w-full sm:w-auto px-8 py-4 border border-white/20 text-white font-bold rounded-full flex items-center justify-center gap-2 hover:bg-white/5 transition-colors"
+              className="w-full sm:w-auto px-6 py-4 border border-white/20 text-white font-bold rounded-full flex items-center justify-center gap-2 hover:bg-white/5 transition-colors text-sm"
             >
-              Download Resume <LuDownload size={20} />
+              Fullstack Resume <LuDownload size={18} />
+            </a>
+            <a
+              href="/pdf/Don_Kings_IzeIyamu_CV_Product_Manager.pdf"
+              download
+              className="w-full sm:w-auto px-6 py-4 border border-white/20 text-white font-bold rounded-full flex items-center justify-center gap-2 hover:bg-white/5 transition-colors text-sm"
+            >
+              Product Resume <LuDownload size={18} />
             </a>
           </div>
         </motion.div>

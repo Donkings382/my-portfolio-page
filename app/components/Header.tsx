@@ -29,7 +29,7 @@ export default function Header() {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-white dark:bg-[#0A0A0A] md:bg-white/80 md:dark:bg-[#0A0A0A]/80 backdrop-blur-md border-b border-black/10 dark:border-white/10">
+    <header className="fixed top-0 left-0 w-full z-50 bg-white dark:bg-[#0A0A0A] md:bg-white/80 md:dark:bg-[#0A0A0A]/80 backdrop-blur-md border-b border-black/10 dark:border-white/10 text-black dark:text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -97,7 +97,7 @@ export default function Header() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed inset-0 z-50 bg-white dark:bg-[#0A0A0A] md:hidden flex flex-col shadow-2xl"
+              className="fixed inset-0 z-50 bg-white dark:bg-[#0A0A0A] text-black dark:text-white md:hidden flex flex-col shadow-2xl"
             >
               <div className="flex justify-between p-4 h-16 items-center border-b border-black/5 dark:border-white/5">
                 <Link
@@ -115,7 +115,7 @@ export default function Header() {
                   <HiX size={24} />
                 </button>
               </div>
-              <nav className="flex flex-col items-center justify-center flex-grow space-y-8 pb-20 bg-black">
+              <nav className="flex flex-col items-center justify-center flex-grow space-y-8 pb-20">
                 {navLinks.map((link, i) => (
                   <motion.div
                     key={link.name}
